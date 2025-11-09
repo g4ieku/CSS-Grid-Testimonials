@@ -33,4 +33,36 @@ body {
   background-color: rgba(87, 199, 133, 1);
 }
 
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
 /* Footer */
+.footer {
+  width: 100%;
+  background: #333;
+}
+
+.footer__flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding: 10px 15px;
+  line-height: 1.4;
+  color: #fff;
+  font-size: 14px;
+}
+
+.footer__flex h4 {
+  margin-bottom: 10px;
+}
+
+.footer__flex a {
+  color: #fff;
+  transition: all 0.75s ease-in-out;
+}
+
+.footer__flex a:hover i {
+  color: #0046ff;
+}
