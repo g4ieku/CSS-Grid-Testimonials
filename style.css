@@ -143,3 +143,27 @@ body {
 .footer__flex a:hover i {
   color: #0046ff;
 }
+
+@media screen and (max-width: 1050px) {
+  .testimonials {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials .card:nth-child(1) {
+    grid-column: 1 span;
+  }
+
+  .testimonials .card:nth-child(3) {
+    grid-row: 1 span;
+  }
+
+  .testimonials .card:nth-child(5) {
+    grid-column: 1 span;
+  }
+}
